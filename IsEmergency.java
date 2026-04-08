@@ -1,0 +1,4 @@
+interface IsEmergency {
+    void soundSiren();
+}
+
